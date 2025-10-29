@@ -50,19 +50,21 @@
 		{
 			"id": "pointer:pointer",
 			"typeName": "pointer",
-			"x": 177.33333206176758,
-			"y": 470,
-			"lastActivityTimestamp": 1761662055844,
+			"x": 251.66640090942383,
+			"y": 99,
+			"lastActivityTimestamp": 1761675309014,
 			"meta": {}
 		},
 		{
 			"followingUserId": null,
 			"opacityForNextShape": 1,
-			"stylesForNextShape": {},
+			"stylesForNextShape": {
+				"tldraw:dash": "solid"
+			},
 			"brush": null,
 			"scribbles": [],
 			"cursor": {
-				"type": "nesw-resize",
+				"type": "move",
 				"rotation": 0
 			},
 			"isFocusMode": false,
@@ -106,7 +108,7 @@
 			"selectedShapeIds": [
 				"shape:FISNsyE8RQlRquy_mAyNa"
 			],
-			"hoveredShapeId": "shape:FISNsyE8RQlRquy_mAyNa",
+			"hoveredShapeId": null,
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
 			"focusedGroupId": null,
@@ -116,16 +118,16 @@
 			"typeName": "instance_page_state"
 		},
 		{
-			"x": -33.33333206176758,
-			"y": 0,
+			"x": 33.33359909057617,
+			"y": 79,
 			"z": 1,
 			"meta": {},
 			"id": "camera:page:page",
 			"typeName": "camera"
 		},
 		{
-			"x": 176.9999999999999,
-			"y": 82.70826719604457,
+			"x": 100.99999999999989,
+			"y": -23.291732803955426,
 			"rotation": 0,
 			"isLocked": false,
 			"opacity": 1,
